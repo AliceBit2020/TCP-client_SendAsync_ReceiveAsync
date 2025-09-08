@@ -56,6 +56,7 @@ namespace TCP_client
 
         private void button1_Click(object sender, EventArgs e)
         {
+            ////Task.Run  
             Thread thread = new Thread(new ThreadStart(Connect));
             thread.IsBackground = true;
             thread.Start();          
